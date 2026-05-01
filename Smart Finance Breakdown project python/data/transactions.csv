@@ -1,0 +1,6 @@
+ID,Date,Type,Category,Amount,Payment,Note
+1,26-04-2026,Expense,Food,2000.0,cash,Lunch
+2,26-03-2026,Expense,sports,500.0,upi,stake
+3,20-02-2026,Expense,Sports,9000.0,UPI,Stake
+4,20-03-2026,Expense,Netflix,499.0,UPI,Monthly
+5,26-04-2026,Income,Work,2000.0,UPI,Salary
